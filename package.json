@@ -1,0 +1,11 @@
+{
+  "name": "devkit-disposable-todo",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check src/todo.js && node --check test/todo.test.js",
+    "build": "node -e \"import('./src/todo.js').then(() => console.log('build smoke check passed'))\""
+  }
+}
